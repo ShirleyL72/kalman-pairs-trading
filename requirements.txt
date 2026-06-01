@@ -1,0 +1,12 @@
+numpy>=2.0
+pandas>=2.2
+yfinance>=0.2.60
+pandas-datareader>=0.10
+statsmodels>=0.14
+scipy>=1.15
+matplotlib>=3.10
+seaborn>=0.13
+pytest>=8.0
+jupyter>=1.0
+notebook>=7.0
+ipykernel>=6.0
